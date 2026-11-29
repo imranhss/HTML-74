@@ -1,103 +1,37 @@
-
-/* Universal Selector */
 * {
     margin: 0px;
     padding: 0px;
-    box-sizing: border-box;
 }
 
-/* Sidebar Section */
 #sidebar {
-
-    /* Float sidebar to the left */
+    
     float: left;
-
-    /* Sidebar background color */
     background-color: azure;
-
-    /* Sidebar width */
     width: 10%;
-
-    /* Full viewport height */
     height: 100vh;
-
-    /* Add some spacing */
-    padding-top: 20px;
 }
 
-/* Sidebar Heading */
-#sidebar h3 {
-    text-align: center;
-    font-size: 16px;
-    margin-bottom: 20px;
-}
-
-/* Sidebar List */
-#sidebar ul {
-    list-style: none;
-}
-
-/* Sidebar List Items */
-#sidebar ul li {
-
-    /* Space between menu items */
-    padding: 10px;
-
-}
-
-/* Sidebar Links */
-#sidebar ul li a {
-
-    /* Remove underline */
-    text-decoration: none;
-
-    /* Text color */
-    color: black;
-
-    /* Make link fill available width */
-    display: block;
-
-    /* Add inner spacing */
-    padding: 10px;
-
-}
-
-/* Hover Effect */
-#sidebar ul li a:hover {
-
-    background-color: green;
-    color: white;
-    border-radius: 5px;
-
-}
-
-/* Content Section */
 #content {
 
-    /* Float content to the right */
     float: right;
-
-    /* Content width */
+    background-color: rgb(244, 240, 255);
     width: 90%;
-
-    /* Full viewport height */
     height: 100vh;
 
-    /* Background color */
-    background-color: rgb(244, 240, 255);
-
 }
 
-/* Iframe Styling */
-#content iframe {
-
-    /* Take full content width */
+iframe {
     width: 100%;
-
-    /* Take full content height */
-    height: 100%;
-
-    /* Remove iframe border */
-    border: none;
+    height: 100vh;
 
 }
+
+#sidebar ul li a{
+    text-decoration: none;
+    
+}
+#sidebar ul li{
+    padding: 10px;
+    
+}
+
